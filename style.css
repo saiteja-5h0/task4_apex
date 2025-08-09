@@ -1,0 +1,262 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  color: #333;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #007BFF, #0056b3);
+  color: white;
+  padding: 1em 2em;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav h2 {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffdd57;
+}
+
+/* ===== Button to Product Page ===== */
+.but {
+  display: flex;
+  justify-content: center;
+  margin: 1.5em 0;
+}
+
+.but button {
+  background: linear-gradient(90deg, #ff7f50, #ff4500);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.but button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff6347, #e63900);
+}
+
+.but button a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 2em;
+  background: white;
+  margin: 1em auto;
+  border-radius: 12px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h1, section h2 {
+  color: #0056b3;
+}
+
+/* ===== To-Do List ===== */
+#todo input {
+  padding: 0.6em;
+  margin-right: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+#todo input:focus {
+  border-color: #007BFF;
+}
+
+#todo button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#todo button:hover {
+  background: #0056b3;
+}
+
+#taskList {
+  margin-top: 1em;
+  list-style: none;
+  padding: 0;
+}
+
+#taskList li {
+  margin-bottom: 0.5em;
+  background: #e0f7fa;
+  padding: 0.5em 0.8em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#taskList li:hover {
+  background: #b2ebf2;
+}
+
+/* ===== Product Listing ===== */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5em;
+  margin-top: 1.5em;
+}
+
+.product {
+  padding: 1em;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.product strong {
+  display: block;
+  font-size: 18px;
+  color: #333;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-bottom: 1em;
+}
+
+.filters select {
+  padding: 0.5em;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: border 0.3s ease;
+}
+
+.filters select:focus {
+  border-color: #007BFF;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  nav ul {
+    flex-direction: column;
+    gap: 0.8em;
+  }
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* To-do List Animation */
+#taskList li {
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+/* Product Card Animation */
+.product {
+  animation: fadeInUp 0.5s ease forwards;
+  opacity: 0; /* Start hidden until shown via JS */
+}
+
+.product.show {
+  opacity: 1;
+}
+
+/* Hover Glow Effect */
+.product:hover {
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.2);
+}
+
+.filters select {
+  transition: transform 0.2s ease;
+}
+
+.filters select:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Navigation Slide-In ===== */
+@keyframes slideDown {
+  from {
+    transform: translateY(-60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+nav {
+  animation: slideDown 0.6s ease forwards;
+}
+
+/* ===== Hero Section Fade-In ===== */
+.hero-section {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}

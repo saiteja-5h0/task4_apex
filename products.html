@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <h2>My Portfolio</h2>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="products.html">Products</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+<header class="hero-section" style="text-align:center; padding: 3em 1em; background: linear-gradient(135deg, #ff7f50, #ff4500); color: white;">
+  <h1>🛍️ Product Showcase</h1>
+  <p>Browse my curated collection of products with filters and sorting options.</p>
+</header>
+
+  <!-- Filters -->
+  <section>
+    <h2>Filter & Sort</h2>
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="books">Books</option>
+        <option value="clothing">Clothing</option>
+      </select>
+
+      <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="low">Under ₹500</option>
+        <option value="medium">₹500 - ₹1000</option>
+        <option value="high">Above ₹1000</option>
+      </select>
+
+      <select id="sortBy">
+        <option value="default">Sort By</option>
+        <option value="rating">Rating</option>
+        <option value="price">Price</option>
+      </select>
+    </div>
+
+    <!-- Product Container -->
+    <div id="productContainer" class="products"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

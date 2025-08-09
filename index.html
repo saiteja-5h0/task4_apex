@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <h2>My Portfolio</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+<header class="hero-section" style="text-align:center; padding: 3em 1em; background: linear-gradient(135deg, #007BFF, #00b4d8); color: white;">
+  <h1>Welcome to My Portfolio</h1>
+  <p>Showcasing my work, skills, and creative projects.</p>
+  <div class="but">
+    <button><a href="products.html">View My Products</a></button>
+  </div>
+</header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h1>About Me</h1>
+    <p>I am M SAITEJA currently pursuing my btech in CMR institute of technology of 3rd year in Computer Science Engineering.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h1>Projects</h1>
+    <p>Here are some of my recent works:</p>
+    <ul>
+      <li>PORTFOLIO WEBSITE</li>
+      <li>PLACEMENT MANAGEMENT SYSTEM</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h1>Contact</h1>
+    <p><strong>Email:</strong> saitejamulinti@gmail.com</p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sai-teja-8a6544348/" target="_blank">sai teja</a></p>
+  </section>
+
+  <!-- To-Do List Section -->
+  <section id="todo">
+    <h2>📝 To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Add a new task" />
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
